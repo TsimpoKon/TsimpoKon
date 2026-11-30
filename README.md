@@ -1,8 +1,8 @@
 # Junior Full-Stack Developer
 
-I am an aspiring full-stack developer with a background in computer science and ongoing studies in web design. I enjoy building practical web applications with clear structure, responsive interfaces, reliable data handling, and maintainable code.
+I am a junior full-stack developer with a bachelor's degree in Web Development and a background in computer science. I enjoy building practical web applications with clear structure, responsive interfaces, reliable data handling, and maintainable code.
 
-My experience includes freelance website development, programming, and relational databases. I am currently expanding my skills through a portfolio of full-stack applications.
+I have previously developed websites as a freelancer, gaining practical experience in web development alongside my academic background in programming and relational databases. I am currently expanding my skills through a portfolio of full-stack applications.
 
 ## Technical profile
 
@@ -10,6 +10,7 @@ My experience includes freelance website development, programming, and relationa
 | --- | --- |
 | Frontend | HTML, CSS, JavaScript |
 | Backend and programming | Python, PHP, Java, C, C++ |
+| Desktop development | JavaFX |
 | Data | SQL, relational databases |
 | Currently exploring | React, TypeScript, FastAPI, Node.js, Express, PostgreSQL, Docker, automated testing and CI/CD |
 
@@ -40,6 +41,13 @@ A team workspace with Kanban boards, task assignments, role-based permissions an
 An application for uploading documents and asking questions about their contents, with answers supported by document references.
 
 **Planned stack:** React, TypeScript, Python, FastAPI, PostgreSQL, vector search, AI API
+
+## Education & Experience
+
+- Bachelor's degree in Web Development
+- Academic background in Computer Science
+- Freelance website development
+- Programming experience with Java, JavaFX, Python and SQL
 
 ## Current engineering focus
 
