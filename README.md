@@ -14,9 +14,9 @@ I have previously developed websites as a freelancer, gaining practical experien
 | Data | SQL, relational databases |
 | Currently exploring | React, TypeScript, FastAPI, Node.js, Express, PostgreSQL, Docker, automated testing and CI/CD |
 
-## Portfolio roadmap
+## Featured projects
 
-CareerPilot, Cartify and TeamSpace are tested MVPs. DocuMind AI is planned.
+Four full-stack portfolio MVPs covering REST APIs, e-commerce, real-time collaboration and document intelligence.
 
 ### [CareerPilot — Job Application Management Platform](https://github.com/TsimpoKon/career-pilot)
 
@@ -48,11 +48,15 @@ A team workspace with Kanban boards, task assignments, role-based permissions an
 
 [Source code](https://github.com/TsimpoKon/team-space) · [CI results](https://github.com/TsimpoKon/team-space/actions)
 
-### DocuMind AI — Document Assistant
+### [DocuMind AI — Document Assistant](https://github.com/TsimpoKon/documind-ai)
 
 An application for uploading documents and asking questions about their contents, with answers supported by document references.
 
-**Planned stack:** React, TypeScript, Python, FastAPI, PostgreSQL, vector search, AI API
+**Stack:** React, TypeScript, Python, FastAPI, PostgreSQL, pgvector, PyMuPDF, OpenAI API, Docker, Pytest, Vitest, Playwright
+
+**Status:** Implemented MVP with offline browser demonstration and page references; full CI confirmation pending. Live OpenAI mode is unverified.
+
+[Source code and dashboard preview](https://github.com/TsimpoKon/documind-ai) · [CI results](https://github.com/TsimpoKon/documind-ai/actions)
 
 ## Education & Experience
 
