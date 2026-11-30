@@ -16,7 +16,7 @@ I have previously developed websites as a freelancer, gaining practical experien
 
 ## Portfolio roadmap
 
-CareerPilot and Cartify are tested MVPs. TeamSpace and DocuMind AI are planned.
+CareerPilot, Cartify and TeamSpace are tested MVPs. DocuMind AI is planned.
 
 ### [CareerPilot — Job Application Management Platform](https://github.com/TsimpoKon/career-pilot)
 
@@ -38,11 +38,15 @@ An online shopping application with a product catalog, search and filtering, sho
 
 [Source code](https://github.com/TsimpoKon/cartify) · [CI results](https://github.com/TsimpoKon/cartify/actions)
 
-### TeamSpace — Collaborative Project Management System
+### [TeamSpace — Collaborative Project Management System](https://github.com/TsimpoKon/team-space)
 
 A team workspace with Kanban boards, task assignments, role-based permissions and real-time updates.
 
-**Planned stack:** React, TypeScript, Node.js, Express, PostgreSQL, WebSockets
+**Stack:** React, TypeScript, Node.js, Express, PostgreSQL, Socket.IO, Docker, Vitest, Playwright
+
+**Status:** MVP verified by GitHub Actions (CI #2), including multi-user real-time collaboration and workspace permissions.
+
+[Source code](https://github.com/TsimpoKon/team-space) · [CI results](https://github.com/TsimpoKon/team-space/actions)
 
 ### DocuMind AI — Document Assistant
 
