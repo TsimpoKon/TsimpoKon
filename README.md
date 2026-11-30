@@ -16,13 +16,17 @@ I have previously developed websites as a freelancer, gaining practical experien
 
 ## Portfolio roadmap
 
-The following projects are planned. Source code, technical documentation and verified test results will be added as development progresses.
+CareerPilot is a tested MVP. The remaining projects are planned.
 
-### CareerPilot — Job Application Management Platform
+### [CareerPilot — Job Application Management Platform](https://github.com/TsimpoKon/career-pilot)
 
 A full-stack application for organizing job applications, tracking interviews and visualizing job-search progress.
 
-**Planned stack:** React, TypeScript, Python, FastAPI, PostgreSQL
+**Stack:** React, TypeScript, Python, FastAPI, PostgreSQL, Docker, Pytest, Vitest, Playwright
+
+**Status:** MVP verified by GitHub Actions (CI #40); public deployment pending.
+
+[Source code and dashboard preview](https://github.com/TsimpoKon/career-pilot) · [CI results](https://github.com/TsimpoKon/career-pilot/actions)
 
 ### Cartify — E-commerce Platform
 
