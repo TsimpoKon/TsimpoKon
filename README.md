@@ -1,16 +1,55 @@
-## Hi there 👋
+# Junior Full-Stack Developer
 
-<!--
-**TsimpoKon/TsimpoKon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring full-stack developer with a background in computer science and ongoing studies in web design. I enjoy building practical web applications with clear structure, responsive interfaces, reliable data handling, and maintainable code.
 
-Here are some ideas to get you started:
+My experience includes freelance website development, programming, and relational databases. I am currently expanding my skills through a portfolio of full-stack applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical profile
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript |
+| Backend and programming | Python, PHP, Java, C, C++ |
+| Data | SQL, relational databases |
+| Currently exploring | React, TypeScript, FastAPI, Node.js, Express, PostgreSQL, Docker, automated testing and CI/CD |
+
+## Portfolio roadmap
+
+The following projects are planned. Source code, technical documentation and verified test results will be added as development progresses.
+
+### CareerPilot — Job Application Management Platform
+
+A full-stack application for organizing job applications, tracking interviews and visualizing job-search progress.
+
+**Planned stack:** React, TypeScript, Python, FastAPI, PostgreSQL
+
+### Cartify — E-commerce Platform
+
+An online shopping application with a product catalog, search and filtering, shopping carts, order management and an administrative interface.
+
+**Planned stack:** React, TypeScript, Node.js, Express, PostgreSQL
+
+### TeamSpace — Collaborative Project Management System
+
+A team workspace with Kanban boards, task assignments, role-based permissions and real-time updates.
+
+**Planned stack:** React, TypeScript, Node.js, Express, PostgreSQL, WebSockets
+
+### DocuMind AI — Document Assistant
+
+An application for uploading documents and asking questions about their contents, with answers supported by document references.
+
+**Planned stack:** React, TypeScript, Python, FastAPI, PostgreSQL, vector search, AI API
+
+## Current engineering focus
+
+- Building complete applications around real user workflows.
+- Designing maintainable frontend and backend architecture.
+- Developing REST APIs and relational database schemas.
+- Strengthening authentication, validation and application security.
+- Learning automated testing, containerization and deployment.
+- Writing clear technical documentation.
+
+## Contact
+
+For professional opportunities and technical discussions, visit my [GitHub profile](https://github.com/TsimpoKon).
